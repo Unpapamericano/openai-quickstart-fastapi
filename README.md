@@ -1,4 +1,15 @@
-# OpenAI and FastAPI - Python example app
+# OpenAI and FastAPI quickstart
+
+Follow a model-backed request from the example web form to the Python application.
+
+This repository is a fork of [oikosohn/openai-quickstart-fastapi](https://github.com/oikosohn/openai-quickstart-fastapi). The upstream documentation follows.
+
+## Start here
+
+- [templates/index.html](templates/index.html)
+- [app.py](app.py)
+- [requirements.txt](requirements.txt)
+
 
 This is an example pet name generator app used in the OpenAI API [quickstart tutorial](https://beta.openai.com/docs/quickstart). It uses the [FastAPI](https://fastapi.tiangolo.com/) web framework. 
 
@@ -63,5 +74,3 @@ This repogitory is based on the Flask code at [openai-quickstart-python](https:/
 ## Reference
 
 - [openai/openai-quickstart-python](https://github.com/openai/openai-quickstart-python)
-
-
